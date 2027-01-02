@@ -1,0 +1,1 @@
+require('esbuild').buildSync({entryPoints:['main.tsx'],bundle:true,jsx:'automatic',minify:true,define:{'process.env.NODE_ENV':'"production"'},outfile:'../app.js',nodePaths:process.env.NODE_PATH?.split(':')||[]});
